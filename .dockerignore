@@ -1,0 +1,11 @@
+.git
+.gitignore
+*.tar.gz
+*.zip
+out/
+work/
+build/
+tmp/
+examples/*/out/
+examples/*/build/
+examples/*/musl-*/
